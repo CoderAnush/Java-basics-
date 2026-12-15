@@ -2,7 +2,7 @@
 
 # ☕ Learning Java
 
-![JDK](https://img.shields.io/badge/JDK-21%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-21%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
 
